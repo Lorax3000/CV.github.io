@@ -46,6 +46,14 @@ section { max-width: 1160px; margin: 0 auto; padding: 5rem 6vw; }
 .web p:last-child { margin: 0; }
 .web + .web { margin-top: 1.5rem; }
 
+/* 3D-työt */
+#kolmiulotteiset { padding-top: 0; }
+.models { display: grid; grid-template-columns: 720fr 985fr; gap: 1.75rem 1.25rem; margin-top: 1.5rem; }
+.models .wide { grid-column: 1 / -1; }
+.models figure { margin: 0; }
+.models img, .models video { display: block; width: 100%; height: auto; border-radius: .75rem; }
+.models figcaption { margin-top: .6rem; font-weight: 600; }
+
 #taidot { padding-top: 0; }
 dl { margin: 0; }
 dl div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; padding: .55rem 0; }
@@ -63,6 +71,7 @@ footer .button:hover { background: var(--white); }
 footer a:focus-visible { outline-color: var(--leaf); }
 
 @media (max-width: 760px) {
+  .models { grid-template-columns: 1fr; }
   nav { justify-content: flex-start; }
   .hero-text { max-width: none; margin-right: 1.5rem; padding-right: 1.75rem; }
   .game, .about { grid-template-columns: 1fr; gap: 2rem; }
